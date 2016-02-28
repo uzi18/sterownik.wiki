@@ -1,2 +1,1 @@
 
-![Schemat sterownika](https://cloud.githubusercontent.com/assets/17075107/12995064/f0a87d48-d124-11e5-93fc-b74074b1a75f.jpg)
