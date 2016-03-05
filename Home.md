@@ -1,3 +1,3 @@
-[Schemat połaczeń sterownika](https://github.com/uzi18/sterownik/blob/master/arduino/schemat_sterownika.pdf)
+[Schemat połaczeń sterownika](https://github.com/uzi18/sterownik/raw/master/arduino/schemat_sterownika.pdf)
 
 
