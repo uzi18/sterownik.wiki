@@ -1,2 +1,1 @@
-opis pliku konfiguracyjnego 
-********TEST******** TEST TEST TEST
+opis pliku konfiguracyjnego **TEST** __TEST__ *TEST* TEST
