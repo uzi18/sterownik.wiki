@@ -1,1 +1,5 @@
-opis pliku konfiguracyjnego **TEST** __TEST__ *TEST* TEST
+opis pliku konfiguracyjnego 
+* **TEST** - to to 
+* __TEST__ - to tamo
+* *TEST* - tego nie ma
+* TEST - to jest
