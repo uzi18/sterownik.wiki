@@ -1,5 +1,7 @@
 opis pliku konfiguracyjnego 
-* **TEST** - to to 
-* __TEST__ - to tamo
+opcja: 
+PIEC_TEST=
+* **TEST** - to jest 
+* __TEST__ - to tez
 * *TEST* - tego nie ma
-* TEST - to jest
+* TEST - tego tez
