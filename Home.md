@@ -41,4 +41,3 @@
 - [ ] zegar czasu rzeczywistego DS1307
 - [ ] powiadomienie o alarmie
 - [ ] programatory dla ogrzewania tygodniowego
-- [ ] zegar czasu rzeczywistego DS1307
