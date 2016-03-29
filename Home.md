@@ -6,21 +6,39 @@
 
 [Schemat połączeń sterownika](https://github.com/uzi18/sterownik/raw/master/arduino/schemat_sterownika.pdf)
 
-### Lista funkcji sterownika (Hardware):
+### Lista funkcji sterownika - Hardware:
 * Sterowanie dmuchawą
   - [x]  DC - poprzez wyjscie pwm
   - [x]  AC - poprzez wyjscie pwm
   - [ ]  AC - triak + detekcja zera - w trakcie testów
-* Sterowanie podajnikiem
-  - [x]
-* Sterowanie pompami:
-  - [x] CO
-  - [x] CWU1
-  - [x] CWU2
+* Sterowanie wyjsciami:
+  - [x] podajnikiem
+  - [x] pompa CO
+  - [x] pompa CWU1
+  - [x] pompa CWU2
+  - [x] zawór 4D
 * Pomiar temperatur z czujników:
   - [x] DS1820,DS18B20,DS18S20
   - [ ] KTY81-210
   - [ ] LM35
-* Sterowanie wyjściami:
-  - [x] Moduł triaków
-  - [X] Moduł przekaźników
+* Sterowanie wyjściami w formie:
+  - [x] modułu triaków
+  - [X] modułu przekaźników
+
+### Lista funkcji sterownika - Software:
+- [X] konfiguracja sterownika poprzez plik konfiguracyjny
+- [ ] konfiguracja sterownika poprzez stronę www - częściowa
+- [X] samodzielne utrzymywanie temperatury CO zgodnie z algorytmem spalania
+- [X] wybór algorytmu spalania
+- [X] ulepszenia dla jakości spalania - **czyste spalanie**
+- [X] wsparcie dla starych sterowników bruli/ecoal (+ rozszerzenie ich funkcjonalności)
+- [X] wykres działania algorytmu na stronie www
+- [X] wyliczanie zużycia
+- [X] wyliczanie średniego spalania
+- [X] pomiar czasu pracy podajnika
+- [X] uzupełnianie stanu zasobnika - do pełna oraz w kg. zasypu
+- [ ] wyliczanie czasu do następnego zasypu
+- [ ] zegar czasu rzeczywistego DS1307
+- [ ] powiadomienie o alarmie
+- [ ] programatory dla ogrzewania tygodniowego
+- [ ] zegar czasu rzeczywistego DS1307
