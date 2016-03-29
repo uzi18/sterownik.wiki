@@ -38,6 +38,6 @@
 - [X] pomiar czasu pracy podajnika
 - [X] uzupełnianie stanu zasobnika - do pełna oraz w kg. zasypu
 - [ ] wyliczanie czasu do następnego zasypu
-- [ ] zegar czasu rzeczywistego DS1307
+- [ ] zegar czasu rzeczywistego
 - [ ] powiadomienie o alarmie
 - [ ] programatory dla ogrzewania tygodniowego
