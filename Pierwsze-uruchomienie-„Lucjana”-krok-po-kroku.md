@@ -3,8 +3,9 @@ Pierwsze uruchomienie „Lucjana” krok po kroku
 Potrzebne elementy:
 Arduino MEGA 2560 lub klon        
 ![github](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/mega.jpg) 
-Ethernet Shield  W5100
-Kabel USB
+!Ethernet Shield  W5100
+![github](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/eth.jpg)
+!Kabel USB
 Karta pamięci microSD wraz z czytnikiem
                                                                               
 
