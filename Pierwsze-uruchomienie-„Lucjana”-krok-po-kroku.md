@@ -34,8 +34,6 @@ Karta pamięci microSD wraz z czytnikiem
 10.	Klikamy Upload w trakcie flashowania pojawi się napis **Uploading…** a po zakończeniu w pasku postępu pojawi się **XXXXX bytes uploaded**
 11.	Podłączamy kartę microSD do czytnika kart pamięci i kopiujemy na nią wszystkie pliki z katalogu **sterownik-master/arduino/www** – UWAGA pliki kopiujemy bezpośrednio na kartę pamięci bez tworzenia katalogów 
 
-![github](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/katalog.jpg)
-
 12.	Teraz czas na podłączenie do naszego Arduino MEGA czujników temperatury **DS18B20**. Schemat podłączenia dostępny jest w katalogu **sterownik-master/arduino/schematy**
 13.	Po podłączeniu czujników ściągamy aplikację **PuTTY**  np. z www.putty.org
 14.	W aplikacji putty wybieramy Connection type: **Serial**, Serial line: port COM w moim przypadku **COM4**, Speed: **115200** następnie klikamy **Open**
@@ -87,7 +85,7 @@ _**PIEC_ALGORYTM = ECOAL** zamieniamy na **PIEC_ALGORYTM = RR**<br />_
 
 22.	Zapisujemy plik config.txt i kopiujemy go na kartę pamięci do głównej lokalizacji (bez katalogu)
  
-![github](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/sd1.jpg)
+![github](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/katalog.jpg)
 
 23.	Klikamy prawym przyciskiem myszy na **index.htm**  i wybieramy otwórz za pomocą Notatnik. Wyszukujemy adres **192.168.2.4** i zamieniamy go na adres który podaliśmy jako **NET_IP=** w pliku config.txt i zapisujemy zmiany
 W moim przypadku będzie to: 192.168.100.100
