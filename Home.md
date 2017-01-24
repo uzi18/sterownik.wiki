@@ -4,13 +4,13 @@
 
 [Lista zmian w projekcie](https://github.com/uzi18/sterownik/commits/master)
 
-[Schemat połączeń sterownika](https://github.com/uzi18/sterownik/raw/master/arduino/schemat_sterownika.pdf)
+[Schemat połączeń sterownika](https://github.com/uzi18/sterownik/raw/master/arduino/schematy/schemat_sterownika.pdf)
 
 ### Lista funkcji sterownika - Hardware:
 * Sterowanie dmuchawą
   - [x]  DC - poprzez wyjscie pwm
   - [x]  AC - poprzez wyjscie pwm
-  - [ ]  AC - triak + detekcja zera - w trakcie testów
+  - [X]  AC - triak + detekcja zera
 * Sterowanie wyjsciami:
   - [x] podajnikiem
   - [x] pompa CO
@@ -18,7 +18,8 @@
   - [x] pompa CWU2
   - [x] zawór 4D
 * Pomiar temperatur z czujników:
-  - [x] DS1820,DS18B20,DS18S20
+  - [x] DS1820, DS18B20, DS18S20
+  - [X] MAX31855K, MAX6675K
   - [ ] KTY81-210
   - [ ] LM35
 * Sterowanie wyjściami w formie:
@@ -37,7 +38,8 @@
 - [X] wyliczanie średniego spalania
 - [X] pomiar czasu pracy podajnika
 - [X] uzupełnianie stanu zasobnika - do pełna oraz w kg. zasypu
-- [ ] wyliczanie czasu do następnego zasypu
-- [ ] zegar czasu rzeczywistego
+- [X] wyliczanie czasu do następnego zasypu
+- [X] zegar czasu rzeczywistego
 - [ ] powiadomienie o alarmie
+- [X] programatory dla pracy pompy cyrkulacji CWU
 - [ ] programatory dla ogrzewania tygodniowego
