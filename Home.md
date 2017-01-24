@@ -1,3 +1,9 @@
+## Ze względu na bardzo duże zainteresowanie projektem, a tym samym ilość propozycji, proszę się trzymać poniższych reguł:
+* Wszelkie błędy, propozycje zmian i dodatkowe funkcje zgłaszamy w Issues: https://github.com/uzi18/sterownik/issues
+* Issues zgłaszane przez osoby wspierające Lucjana będą rozpatrywane z pierwszeństwem (link na dole strony).
+* Na stronie wsparcia w uwagach prosze podawać nr. Issue, którego sie tyczy.
+
+#Ważne linki:
 [Najnowszy wsad do procesora](https://github.com/uzi18/sterownik/raw/master/arduino/sterownik_ac_plus_dc_fan.hex)
 
 [Lista zmian w programie procesora](https://github.com/uzi18/sterownik/commits/master/arduino/sterownik_ac_plus_dc_fan.hex)
@@ -50,3 +56,7 @@
 - [X] programatory dla pracy pompy cyrkulacji CWU
 - [ ] programatory dla ogrzewania tygodniowego
 - [X] tryb pracy ręcznej - możliwość ururchamiania poszczególnych urządzeń z menu na wyświetlaczu LCD
+
+
+## Podoba Ci się projekt, kliknij i wesprzyj Lucjana: [![Wesprzyj Lucjana](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/wsparcieDlaLucjana)
+
