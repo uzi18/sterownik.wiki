@@ -16,6 +16,7 @@
   - [x] pompa CO
   - [x] pompa CWU1
   - [x] pompa CWU2
+  - [x] pompa Cyrkulacji CWU
   - [x] zawór 4D
 * Pomiar temperatur z czujników:
   - [x] DS1820, DS18B20, DS18S20
