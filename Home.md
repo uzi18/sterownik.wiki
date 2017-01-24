@@ -27,6 +27,11 @@
   - [x] modułu triaków
   - [X] modułu przekaźników
 
+* Interfejs przy sterowniku:
+  - [x] obsługa LCD 4x20 - na razie to samo co na 2x16
+  - [x] obsługa LCD 2x16
+  - [x] obsługa enkodera/impulsatora z przyciskiem
+
 ### Lista funkcji sterownika - Software:
 - [X] konfiguracja sterownika poprzez plik konfiguracyjny
 - [ ] konfiguracja sterownika poprzez stronę www - częściowa
@@ -44,3 +49,4 @@
 - [ ] powiadomienie o alarmie
 - [X] programatory dla pracy pompy cyrkulacji CWU
 - [ ] programatory dla ogrzewania tygodniowego
+- [X] tryb pracy ręcznej - możliwość ururchamiania poszczególnych urządzeń z menu na wyświetlaczu LCD
