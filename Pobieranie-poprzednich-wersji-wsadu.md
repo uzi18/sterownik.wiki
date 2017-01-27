@@ -4,6 +4,6 @@ Tak można ściągnąć każdą wcześniejszą wersje z repozytorium github:
 2. wybierasz wersje np.0.1.0.93
 3. Po prawej stronie kliknij w znaczek "< >"
 
-4.
+4. Zapisujemy plik hex
 
 5. Zapisany plik hex programujesz np. przez X-Loader.
