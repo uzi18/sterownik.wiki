@@ -34,6 +34,16 @@
 * Sterowanie wyjściami w formie:
   - [x] modułu triaków
   - [X] modułu przekaźników
+* Strona www sterownika:
+  - [x] na karcie SD w module EthernetShield
+  - [ ] w module ESP8266 - w opracowaniu
+  - [X] wykres on-line
+  - [X] status on-line
+  - [X] edycja konfiguracji on-line
+  - [X] restart sterownika on-line
+  - [X] stan zasobnika i przewidywany czas do zasypu
+  - [ ] wsparcie dla Domoticz - w opracowaniu
+  - [ ] wsparcie dla NetTemp - w opracowaniu
 
 * Interfejs przy sterowniku:
   - [x] obsługa LCD 4x20 - na razie to samo co na 2x16
@@ -61,7 +71,8 @@
 - [X] możliwość uruchomienia algorytmu tła zamiast podtrzymania
 - [X] możliwość uruchomienia algorytmu dopalania przed wejściem w tryb podtrzymania
 - [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania - 6 mocy
-- [X] możliwość zdalnego podglądu terminala i zdalnego programowania procesora przy użyciu ESP8266 z firmwarem esp-link
+- [X] możliwość zdalnego podglądu terminala procesora przy użyciu ESP8266 z firmwarem esp-link
+- [X] możliwość zdalnego programowania procesora przy użyciu ESP8266 z firmwarem esp-link
 
 
 
