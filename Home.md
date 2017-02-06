@@ -57,7 +57,11 @@
 - [ ] powiadomienie o alarmie
 - [X] programatory dla pracy pompy cyrkulacji CWU
 - [ ] programatory dla ogrzewania tygodniowego
-- [X] tryb pracy ręcznej - możliwość ururchamiania poszczególnych urządzeń z menu na wyświetlaczu LCD
+- [X] tryb pracy ręcznej - możliwość uruchamiania poszczególnych urządzeń z menu na wyświetlaczu LCD
+- [X] możliwość uruchomienia algorytmu tła zamiast podtrzymania
+- [X] możliwość uruchomienia algorytmu dopalania przed wejściem w podtrzymania
+- [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania 
+
 
 
 ## Podoba Ci się projekt, kliknij i wesprzyj Lucjana: [![Wesprzyj Lucjana](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/wsparcieDlaLucjana)
