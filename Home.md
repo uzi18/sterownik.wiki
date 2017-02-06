@@ -71,9 +71,9 @@
 - [X] możliwość uruchomienia algorytmu tła zamiast podtrzymania
 - [X] możliwość uruchomienia algorytmu dopalania przed wejściem w tryb podtrzymania
 - [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania - 6 mocy
-- [X] możliwość zdalnego podglądu terminala procesora przy użyciu ESP8266 z firmwarem esp-link
-- [X] możliwość zdalnego programowania procesora przy użyciu ESP8266 z firmwarem esp-link
-- [X] możliwość zdalnej aktualizacji ESP8266
+- [X] możliwość zdalnego podglądu terminala procesora przy użyciu ESP8266 z wsadem esp-link
+- [X] możliwość zdalnego programowania procesora przy użyciu ESP8266 z wsadem esp-link
+- [X] możliwość zdalnej aktualizacji wsadu w ESP8266
 
 
 ## Podoba Ci się projekt, kliknij i wesprzyj Lucjana: [![Wesprzyj Lucjana](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/wsparcieDlaLucjana)
