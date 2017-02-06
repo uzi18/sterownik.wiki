@@ -61,6 +61,7 @@
 - [X] możliwość uruchomienia algorytmu tła zamiast podtrzymania
 - [X] możliwość uruchomienia algorytmu dopalania przed wejściem w tryb podtrzymania
 - [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania - 6 mocy
+- [X] możliwość zdalnego podglądu terminala i zdalnego programowania procesora przy użyciu ESP8266 z firmwarem esp-link
 
 
 
