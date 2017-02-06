@@ -59,8 +59,8 @@
 - [ ] programatory dla ogrzewania tygodniowego
 - [X] tryb pracy ręcznej - możliwość uruchamiania poszczególnych urządzeń z menu na wyświetlaczu LCD
 - [X] możliwość uruchomienia algorytmu tła zamiast podtrzymania
-- [X] możliwość uruchomienia algorytmu dopalania przed wejściem w podtrzymania
-- [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania 
+- [X] możliwość uruchomienia algorytmu dopalania przed wejściem w tryb podtrzymania
+- [X] możliwość uruchomienia algorytmu wielomocowego w trybie grzania - 6 mocy
 
 
 
