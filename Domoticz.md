@@ -24,7 +24,7 @@ Akwizycja danych z Lucjana w bazie Domoticz, how-to:
 
       `/home/pi/lucjan/test.py`
 
-      powinny pojawić się temperatury: w terminalu i w czujnikach domoticz
+      powinny pojawić się temperatury: w terminalu i w czujnikach domoticz (zakladka Temperatury)
 
 6. ustawiamy skrypt jako uruchamiany z systemem:
 
