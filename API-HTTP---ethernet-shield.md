@@ -16,4 +16,6 @@
 
 /dallas - pokazuje status cujnikow dallas
 
+/setZMIENNA=WARTOSC - zmienia wartosc zmiennej online
+
 /rrw - statystyka i ustawienia wielu mocy
