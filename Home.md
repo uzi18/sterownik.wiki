@@ -1,7 +1,7 @@
 ## Ze względu na bardzo duże zainteresowanie projektem, a tym samym ilość propozycji, proszę się trzymać poniższych reguł:
   * Wszelkie błędy, propozycje zmian i dodatkowe funkcje zgłaszamy w [Issues](https://github.com/uzi18/sterownik/issues)
   * [Issues](https://github.com/uzi18/sterownik/issues) zgłaszane przez osoby wspierające Lucjana będą rozpatrywane z pierwszeństwem.  
-  * Na [stronie wsparcia](https://www.paypal.me/wsparcieDlaLucjana) w uwagach prosze podawać nr. [issue](https://github.com/uzi18/sterownik/issues), którego sie tyczy.  
+  * Na [stronie wsparcia](https://www.paypal.me/wsparcieDlaLucjana) w uwagach prosze podawać nr. [issue](https://github.com/uzi18/sterownik/issues), którego sie tyczy.    
 
 
 
