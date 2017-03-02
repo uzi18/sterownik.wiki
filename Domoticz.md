@@ -30,6 +30,6 @@ Akwizycja danych z Lucjana w bazie Domoticz, how-to:
 
 8. ustawiamy skrypt jako uruchamiany z systemem:  
   `sudo echo "sudo -u pi python /home/pi/lucjan/test.py" >> /etc/rc.local`  
-  trzeba zwrócić jeszcze uwagę czy w pliku /etc/rc.local (jeśli) jest linijka `exit 0` i przenieść ją na koniec pliku  
+  trzeba zwrócić jeszcze uwagę czy w pliku /etc/rc.local jest linijka `exit 0` i przenieść ją na koniec pliku  
 
 9. Robimy restart malinki i sprawdzamy na stronie IP_Malinki:8080 czy wszystko działa jak trzeba. 
