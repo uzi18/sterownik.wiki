@@ -18,7 +18,7 @@
 * Sterowanie dmuchawą
   - [x]  DC - poprzez wyjscie pwm
   - [x]  AC - poprzez wyjscie pwm
-  - [X]  AC - triak + detekcja zera
+  - [X]  AC - triak + [detekcja zera](https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/img/pierwsze_uruchomienie/mega.jpg) 
 * Sterowanie wyjsciami:
   - [x] podajnikiem
   - [x] pompa CO
