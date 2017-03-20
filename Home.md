@@ -42,8 +42,8 @@
   - [X] edycja konfiguracji on-line
   - [X] restart sterownika on-line
   - [X] stan zasobnika i przewidywany czas do zasypu
-  - [X] wsparcie dla Domoticz - w opracowaniu
-  - [X] wsparcie dla NetTemp - w opracowaniu
+  - [X] wsparcie dla Domoticz
+  - [X] wsparcie dla NetTemp
 
 * Interfejs przy sterowniku:
   - [x] obsługa LCD 4x20 - na razie to samo co na 2x16
