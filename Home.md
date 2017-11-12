@@ -18,7 +18,7 @@
 * Sterowanie dmuchawą
   - [x]  DC - poprzez wyjscie pwm
   - [x]  AC - poprzez wyjscie pwm
-  - [X]  AC - triak + [detekcja zera](../../wiki/detektor-zera-sieci)
+  - [X]  AC - triak + [detekcja zera](../detektor-zera-sieci)
 * Sterowanie wyjsciami:
   - [x] podajnikiem
   - [x] pompa CO
