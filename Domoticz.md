@@ -25,7 +25,7 @@ Akwizycja danych z Lucjana w bazie Domoticz, how-to:
   w pliku lucjan/konfiguracja.py trzeba wpisać IP Lucjana, port na którym pracuje Domoticz, jeśli inny niż domyślny.  
 
 7. uruchamiamy skrypt:  
-  `/home/pi/lucjan/test.py`  
+  `python /home/pi/lucjan/test.py`  
   powinny zacząć pojawiać się temperatury: w terminalu i w czujnikach Domoticz (zakładka Temperatury)
 
 8. ustawiamy skrypt jako uruchamiany z systemem:  
