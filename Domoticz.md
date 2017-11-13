@@ -11,6 +11,7 @@ Akwizycja danych z Lucjana w bazie Domoticz, how-to:
       `mkdir ~/lucjan && cd ~/lucjan`        
       `wget https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/Domoticz/test.py`  
       `wget https://raw.githubusercontent.com/uzi18/sterownik/master/arduino/Domoticz/konfiguracja.py`  
+      `chmod +x *.py`  
 		
 3. wchodzimy do panela Domoticz (domyślnie http://IP_Malinki:8080)  
   w `Konfiguracja -> Sprzęt` dodajemy nowe urządzenie, nazywamy je dowolnie, np. Piec  
