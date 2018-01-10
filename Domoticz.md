@@ -30,7 +30,8 @@ Akwizycja danych z Lucjana w bazie Domoticz, how-to:
   powinny zacząć pojawiać się temperatury: w terminalu i w czujnikach Domoticz (zakładka Temperatury)
 
 8. ustawiamy skrypt jako uruchamiany z systemem:  
-  `sudo echo "sudo -u pi python /home/pi/lucjan/test.py" >> /etc/rc.local`  
+  `sudo apt-get install screen avrdude`  
+  `sudo sed -i "s@^exit 0@\nsudo -u pi screen -dmS Lucjan python /home/pi/lucjan/test.py\nexit 0@" /etc/rc.local`  
   trzeba zwrócić jeszcze uwagę czy w pliku /etc/rc.local jest linijka `exit 0` i przenieść ją na koniec pliku  
 
 9. Robimy restart malinki i sprawdzamy na stronie IP_Malinki:8080 czy wszystko działa jak trzeba. 
