@@ -57,11 +57,6 @@ Przez jaki czas silnik dmuchawy wchodzi na zadane obroty. Wartość w sekundach.
 
 Jaką moc można podać na silnik podczas rozruchu nie ryzykując zbyt dużego obciążenia. Wartości od 0 do 100. 
 
-`DM_PLUS_CZAS =`
-
-Wartość w sekundach. Dodaje podaną w punkcie 16 ilość mocy nadmuchu na podany czas. Przydaje sie podczas rozpalania nowej dawki gdyż ogranicza kopcenie. 
-
-
 ### Detektor Zera
 
 `DETEKTOR_TESTUJE_BEZPIECZNIK=1`
@@ -103,12 +98,66 @@ Alternatywnie, można określić temperaturę wewnętrzną, po osiągnięciu kt�
 Może przyjmować wartości 0 lub WYL_ALGO. Jeśli ustawiono WYL_ALGO, to po wejściu w tryb lato piec zostanie wyłączony. 
 
 ### Czujniki
+
+`T_MAPUJ_Z_ECOAL=1`
+
+`T_MAPUJ_Z_BRULI=1`
+
+Wartości 0 lub 1. Jeśli 1 – pobiera dane z czujników temperatury sterowników Ecoal lub Bruli po RS232.
+
+`TPIEC=DALLAS[1234567891234567]`
+
+`TZEW=DALLAS[1234567891234567]`
+
+`TPIEC=DALLAS[1234567891234567]`
+
+`TPOWROT=DALLAS[1234567891234567]`
+
+`TPODAJNIK=DALLAS[1234567891234567]`
+
+`TCWU=DALLAS[1234567891234567]`
+
+`T1=DALLAS[1234567891234567]`
+
+Przykład mapowania czujników dallas. Identyfikatory czujników dostępne pod adresem http://adres_ip_lucjana/dallas. 
+
+`TSPALINY = MAX31855[0]`
+
+Mapowanie czujnika temperatury spalin. Może przyjmować wartości `MAX31855[0]`, `MAX6675[0]`, `MAX6675[48.1]` (zmapowanie na pinie CS=48 i z włączonym filtrowaniem. Stosuje się w przypadku, gdyby trzeba było podłączyć drugą termoparę, np. czujnik żaru w retorcie). Ustawić w zależności od posiadanego modelu termopary. 
+
 ### Parametry podajnika
 ### Parametry pracy pieca 
 ### Algorytm RR
 ### Algorytm RRM
+
+`DM_PLUS_CZAS =`
+
+Wartość w sekundach. Dodaje podaną w następnym punkcie ilość mocy nadmuchu na podany czas. Przydaje sie podczas rozpalania nowej dawki gdyż ogranicza kopcenie. 
+
+`DM_PLUS_MOC =`
+
+Wartości 0-100. Dodaje podaną ilość mocy nadmuchu na czas określony w poprzednim punkcie.
+
+`DM_DOPALANIE_CZAS =`
+
+Czas dopalania, w sekundach. Po zakończeniu cyklu palenia dmuchawa podaje jeszcze przez podany tu czas powietrze. Poprawia to proces spalania, zmniejsza ilość spieków. 
+
+`DM_DOPALANIE_MOC =`
+
+Wartości 0-100. Moc z jaką będzie chodzić dmuchawa w dopalaniu. 
+
+`DM_TLO_MOC =`
+
+Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
+
 ### Algorytm RRM2
 ### Algorytm zasypowy
+
+`ZASYPOWY_MOC=30`
+
+Wartości 0-100. Parametr mocy dla kotłów zasypowych, bez podajnika. 
+
+
 ### Termostat, regulator 
 ### CO
 ### CWU
