@@ -7,14 +7,14 @@
 * [Parametry podajnika](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-podajnika)
 * [Parametry pracy pieca](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-pracy-pieca) 
 * [Algorytm Ecoal](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-ecoal)
-* Algorytm RR
-* Algorytm RRM
-* Algorytm RRM2
-* Algorytm zasypowy
-* Termostat, regulator 
-* CO
-* CWU
-* Zawór Czterodrogowy
+* [Algorytm RR](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rr)
+* [Algorytm RRM](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
+* [Algorytm RRM2](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm2)
+* [Algorytm zasypowy](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-zasypowy)
+* [Termostat, regulator](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#termostat,-regulator)
+* [CO](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#co)
+* [CWU](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#cwu)
+* [Zawór Czterodrogowy](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#zawor-czterodrogowy)
 
 
 ### Parametry sieci
