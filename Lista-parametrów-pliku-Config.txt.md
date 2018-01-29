@@ -1,7 +1,7 @@
 * [Parametry sieci](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-sieci)
 * [Parametry dmuchawy](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-dmuchawy)
-* Detektor 0
-* RTC
+* [Detektor zera](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#detektor-zera)
+* [Zegar RTC](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#Zegar-RTC)
 * Autolato
 * Czujniki
 * Parametry podajnika
@@ -45,6 +45,10 @@ Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich 
 
 Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` 
 
+`DM_TYP=0`
+
+Algorytm regulacji mocy dmuchawy. Przyjmuje wartości 0 lub 1. 1 to tryb nowy, bardziej stabilny, ale nie z każdą dmuchawą działa poprawnie. 
+
 ### Detektor Zera
 
 `DETEKTOR_TESTUJE_BEZPIECZNIK=1`
@@ -52,8 +56,21 @@ Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika 
 Jeśli zostanie przepalony bezpiecznik zabezpieczający peryferia – pompki, sterownik zaw. 4D, podajnik (na schemacie 1A, na szynie zasilającej moduł _RELAY, opcja 2 – wentylator AC z AVT1679), to włączy się alarm. Można ustawić na 0 jeśli nie ma tego bezpiecznika lub detektor zera został włączony przed nim. 
 
 
+### Zegar RTC
 
-### RTC
+`RTC_ZIMA=1`
+
+Przełączenie zegara na czas zimowy. Przyjmuje wartości 0 lub 1, gdzie 1 to czas zimowy. 
+
+`RTC=2017-04-07 12:13:14`
+
+`RTC_DATA=2017-04-07`
+
+`RTC_CZAS=12:13:14`
+
+Jeśli zegar nie może pobrać czasu z Internetu, można ustawić datę i czas lub samą datę i sam czas ręcznie. 
+
+
 ### Autolato
 ### Czujniki
 ### Parametry podajnika
