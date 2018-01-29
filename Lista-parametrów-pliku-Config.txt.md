@@ -17,7 +17,6 @@
 
 
 ### Parametry sieci
-Parametry sieci: adres IP Lucjana, adres MAC modułu ethernet shield, brama domyślna, maska podsieci i adres serwera DNS: 
 
 `NET_IP=192.168.2.4`
 
@@ -29,15 +28,20 @@ Parametry sieci: adres IP Lucjana, adres MAC modułu ethernet shield, brama domy
 
 `NET_DNS=192.168.2.1`
 
+Parametry sieci: adres IP Lucjana, adres MAC modułu ethernet shield, brama domyślna, maska podsieci i adres serwera DNS:
+
 ### Parametry dmuchawy
 
-Offset dmuchawy. Może przybierać wartości dodatnie lub ujemne. Ustawić odpowiednią wartość, jeśli na najniższych biegach dmuchawa się zatrzymuje, lub osiąga maksymalne obroty zanim zostanie ustawiony najwyższy bieg. 
 
 `DM_OFFSET = 0`
 
-Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich biegach szybko, na wysokich wolno, to trzeba ustawić na 1. 
+Offset dmuchawy. Może przybierać wartości dodatnie lub ujemne. Ustawić odpowiednią wartość, jeśli na najniższych biegach dmuchawa się zatrzymuje, lub osiąga maksymalne obroty zanim zostanie ustawiony najwyższy bieg. 
 
 `DM_INWERSJA_PWM = 0`
+
+Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich biegach szybko, na wysokich wolno, to trzeba ustawić na 1. 
+
+`DM_MODULACJA = 1`
 
 Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` 
 
