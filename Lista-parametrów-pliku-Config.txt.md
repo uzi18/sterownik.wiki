@@ -6,6 +6,7 @@
 * Czujniki
 * Parametry podajnika
 * Parametry pracy pieca 
+* Algorytm Ecoal
 * Algorytm RR
 * Algorytm RRM
 * Algorytm RRM2
@@ -125,10 +126,127 @@ Przykład mapowania czujników dallas. Identyfikatory czujników dostępne pod a
 
 Mapowanie czujnika temperatury spalin. Może przyjmować wartości `MAX31855[0]`, `MAX6675[0]`, `MAX6675[48.1]` (zmapowanie na pinie CS=48 i z włączonym filtrowaniem. Stosuje się w przypadku, gdyby trzeba było podłączyć drugą termoparę, np. czujnik żaru w retorcie). Ustawić w zależności od posiadanego modelu termopary. 
 
+`T4=SR04T[]`
+
+Do czujnika T4 można przypisać czujnik ultradźwiękowy poziomu węgla w zasobniku JSN-SR04T v. 2.0. Podłączamy TX czujnika pod RX2 na płytce Mega w pole R27 modułu wstawiamy rezystor 47k. 
+
+`OFFSET_T1 = -100`
+
+Do każdego czujnika można dodać offset. Tutaj przykładowo dla czujnika T1 obniżenie odczytywanej temperatury o 10 °C. 
+
 ### Parametry podajnika
+
+`PODAJNIK_CZAS_WYRZUTU = 5`
+
+`PODAJNIK_T_MAX = 60`
+
+Zabezpieczenie przed cofaniem sie żaru. Jeśli TPODAJNIK wzrośnie powyżej T_MAX, uruchamia sie podajnik na czas wyrzutu paliwa z podajnika 5min. i uruchamia sie alarm. 
+
+`PODAJNIK_CZAS_PODNOSZENIA = 30`
+
+`PODAJNIK_T_WYSOKA_POWTORKI = 0`
+
+`PODAJNIK_T_WYSOKA = 50`
+
+Jeśli TPODAJNIK wzrośnie powyżej T_WYSOKA, uruchamia sie cykle 30 sek.  (razy ilość powtórek jeśli ustawiono) podnoszenia żaru. 
+
+`PODAJNIK_TLOKOWY=1`
+
+`TLOK_CZAS_CYKLU=40`
+
+Parametry dla kotła z podajnikiem tłokowym. Czas pełnego ruchu tłoka w sekundach. 
+
+`PODAJNIK_CZAS_DO_OPROZNIENIA = 69000`
+
+Czas w sekundach potrzebny do opróżnienia pełnego zasobnika. 
+
+`PODAJNIK_CZAS_PODAJNIKA = 34500`
+
+Aktualny czas pozostały do opróżnienia zasobnika w sekundach. UWAGA! po uruchomieniu zliczamy od tej wartości (domyślnie 50% zasobnika) i tracimy poziom zasobnika!! Poziom zasobnika ustawiać najlepiej przez WWW. Poziom jest zapisywany na bieżąco w EEPROM i nie znika po odłączeniu zasilania. 
+
+`PODAJNIK_ALARM_MIN=15`
+
+Procent poniżej którego ma wystąpić alarm pustego zasobnika. 
+
+`PODAJNIK_PREDKOSC_PODAWANIA = 240`
+
+Stała zależna od opału w g./min. Należy sprawdzić doświadczalnie. 
+
 ### Parametry pracy pieca 
+
+`PIEC_T_MAX = 90`
+
+Zabezpieczenie przed zbyt wysoka temperatura pieca. 
+
+`PIEC_T_MIN = 40`
+
+Temperatura załączenia pomp. 
+
+`PIEC_ALARM_T_MIN = 45`
+
+Po spadku temperatury poniżej 45 generowany jest alarm. 
+
+`PIEC_TRYB = RECZNY`
+
+`OUT_PODAJNIK=1`
+
+`OUT_POMPACO=0`
+
+`OUT_POMPACWU=0`
+
+`OUT_POMPACWU2=0`
+
+`OUT_POMPACYRK=0`
+
+moc wentylatora 50%:
+
+`OUT_WENTYLATOR=50`
+
+Tryb pracy pieca RECZNY, AUTO. jeśli piec ma automatycznie startować po uruchomieniu - ustawiamy AUTO. W trybie ręcznym można włączać (1) lub wyłączać urządzenia (0). Dmuchawę można ustawiać na dowolną moc. 
+
+### Algorytm Ecoal
+
+`PIEC_ALGORYTM = ECOAL`
+
+Algorytm sterowania piecem taki jak w fabrycznym sterowniku Ecoal.
+
 ### Algorytm RR
+
+Tryb podstawowy. Piec nagrzewa się do zadanej temperatury wykorzystując parametry `RR_PRACA`. Gdy osiągnie zadaną temperaturę, przechodzi w podtrzymanie, zgodnie z parametrami `RR_PODTRZYMAIE`. Działają poniższe parametry: 
+
+`RR_PODTRZYMANIE_CZAS = 10`
+
+Czas podtrzymania, w minutach. W tym czasie piec tylko kontroluje parametry.
+
+`RR_PODTRZYMANIE_PODANIE = 10`
+
+Czas podawania węgla w podtrzymaniu, w sekundach.
+
+`RR_PODTRZYMANIE_POSTOJ = 30`
+
+Czas nadmuchu po podaniu węgla w podtrzymaniu, w sekundach. 
+
+`RR_PODTRZYMANIE_MOC = 40`
+
+Moc dmuchawy w podtrzymaniu. 
+
+`RR_PODTRZYMANIE_CZAS_LATO = 0`
+
+Gdy piec jest w trybie lato `CO_TRYB = LATO` (sekcja [CO](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#zegar-rtc)) i parametr ma wartość inną niż 0 to podtrzymanie nie będzie trwać 10min  (tak jak określono w `RR_PODTRZYMANIE_CZAS = 10`) a tyle ile tu sie wpisze. Parametr podawany w minutach. 
+
+`RR_PRACA_PODANIE = 10`
+
+Czas podawania węgla gdy piec pracuje, w sekundach. 
+
+`RR_PRACA_POSTOJ = 30`
+
+Czas postoju pomiędzy kolejnymi podaniami węgla w czasie pracy. 
+
+`RR_PRACA_MOC = 40
+
 ### Algorytm RRM
+
+W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. 
 
 `DM_PLUS_CZAS =`
 
