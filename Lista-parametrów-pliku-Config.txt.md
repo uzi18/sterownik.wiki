@@ -2,11 +2,11 @@
 * [Parametry dmuchawy](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-dmuchawy)
 * [Detektor zera](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#detektor-zera)
 * [Zegar RTC](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#zegar-rtc)
-* Autolato
-* Czujniki
-* Parametry podajnika
-* Parametry pracy pieca 
-* Algorytm Ecoal
+* [Autolato](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#autolato)
+* [Czujniki](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#czujniki)
+* [Parametry podajnika](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-podajnika)
+* [Parametry pracy pieca](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-pracy-pieca) 
+* [Algorytm Ecoal](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-ecoal)
 * Algorytm RR
 * Algorytm RRM
 * Algorytm RRM2
