@@ -19,15 +19,15 @@
 
 ### Parametry sieci
 
-`NET_IP=192.168.2.4`
+`NET_IP = 192.168.2.4`
 
-`NET_MAC=1A1B1C1D1E1F`
+`NET_MAC = 1A1B1C1D1E1F`
 
-`NET_BRAMA=192.168.2.1`
+`NET_BRAMA = 192.168.2.1`
 
-`NET_MASKA=255.255.255.0`
+`NET_MASKA = 255.255.255.0`
 
-`NET_DNS=192.168.2.1`
+`NET_DNS = 192.168.2.1`
 
 Parametry sieci: adres IP Lucjana, adres MAC modułu ethernet shield, brama domyślna, maska podsieci i adres serwera DNS:
 
@@ -46,7 +46,7 @@ Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich 
 
 Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` ([Algorytm RRM](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
 
-`DM_TYP=0`
+`DM_TYP = 0`
 
 Algorytm regulacji mocy dmuchawy. Przyjmuje wartości 0 lub 1. 1 to tryb nowy, bardziej stabilny, ale nie z każdą dmuchawą działa poprawnie. 
 
@@ -60,22 +60,22 @@ Jaką moc można podać na silnik podczas rozruchu nie ryzykując zbyt dużego o
 
 ### Detektor Zera
 
-`DETEKTOR_TESTUJE_BEZPIECZNIK=1`
+`DETEKTOR_TESTUJE_BEZPIECZNIK = 1`
 
 Jeśli zostanie przepalony bezpiecznik zabezpieczający peryferia – pompki, sterownik zaw. 4D, podajnik (na schemacie 1A, na szynie zasilającej moduł _RELAY, opcja 2 – wentylator AC z AVT1679), to włączy się alarm. Można ustawić na 0 jeśli nie ma tego bezpiecznika lub detektor zera został włączony przed nim. 
 
 
 ### Zegar RTC
 
-`RTC_ZIMA=1`
+`RTC_ZIMA = 1`
 
 Przełączenie zegara na czas zimowy. Przyjmuje wartości 0 lub 1, gdzie 1 to czas zimowy. 
 
-`RTC=2017-04-07 12:13:14`
+`RTC = 2017-04-07 12:13:14`
 
-`RTC_DATA=2017-04-07`
+`RTC_DATA = 2017-04-07`
 
-`RTC_CZAS=12:13:14`
+`RTC_CZAS = 12:13:14`
 
 Jeśli zegar nie może pobrać czasu z Internetu, można ustawić datę i czas lub samą datę i sam czas ręcznie. 
 
@@ -100,33 +100,33 @@ Może przyjmować wartości 0 lub WYL_ALGO. Jeśli ustawiono WYL_ALGO, to po wej
 
 ### Czujniki
 
-`T_MAPUJ_Z_ECOAL=1`
+`T_MAPUJ_Z_ECOAL = 1`
 
-`T_MAPUJ_Z_BRULI=1`
+`T_MAPUJ_Z_BRULI = 1`
 
 Wartości 0 lub 1. Jeśli 1 – pobiera dane z czujników temperatury sterowników Ecoal lub Bruli po RS232.
 
-`TPIEC=DALLAS[1234567891234567]`
+`TPIEC = DALLAS[1234567891234567]`
 
-`TZEW=DALLAS[1234567891234567]`
+`TZEW = DALLAS[1234567891234567]`
 
-`TPIEC=DALLAS[1234567891234567]`
+`TPIEC = DALLAS[1234567891234567]`
 
-`TPOWROT=DALLAS[1234567891234567]`
+`TPOWROT = DALLAS[1234567891234567]`
 
-`TPODAJNIK=DALLAS[1234567891234567]`
+`TPODAJNIK = DALLAS[1234567891234567]`
 
-`TCWU=DALLAS[1234567891234567]`
+`TCWU = DALLAS[1234567891234567]`
 
-`T1=DALLAS[1234567891234567]`
+`T1 = DALLAS[1234567891234567]`
 
 Przykład mapowania czujników dallas. Identyfikatory czujników dostępne pod adresem http://adres_ip_lucjana/dallas. 
 
 `TSPALINY = MAX31855[0]`
 
-Mapowanie czujnika temperatury spalin. Może przyjmować wartości `MAX31855[0]`, `MAX6675[0]`, `MAX6675[48.1]` (zmapowanie na pinie CS=48 i z włączonym filtrowaniem. Stosuje się w przypadku, gdyby trzeba było podłączyć drugą termoparę, np. czujnik żaru w retorcie). Ustawić w zależności od posiadanego modelu termopary. 
+Mapowanie czujnika temperatury spalin. Może przyjmować wartości `MAX31855[0]`, `MAX6675[0]`, `MAX6675[48.1]` (zmapowanie na pinie CS = 48 i z włączonym filtrowaniem. Stosuje się w przypadku, gdyby trzeba było podłączyć drugą termoparę, np. czujnik żaru w retorcie). Ustawić w zależności od posiadanego modelu termopary. 
 
-`T4=SR04T[]`
+`T4 = SR04T[]`
 
 Do czujnika T4 można przypisać czujnik ultradźwiękowy poziomu węgla w zasobniku JSN-SR04T v. 2.0. Podłączamy TX czujnika pod RX2 na płytce Mega w pole R27 modułu wstawiamy rezystor 47k. 
 
@@ -150,9 +150,9 @@ Zabezpieczenie przed cofaniem sie żaru. Jeśli TPODAJNIK wzrośnie powyżej T_M
 
 Jeśli TPODAJNIK wzrośnie powyżej T_WYSOKA, uruchamia sie cykle 30 sek.  (razy ilość powtórek jeśli ustawiono) podnoszenia żaru. 
 
-`PODAJNIK_TLOKOWY=1`
+`PODAJNIK_TLOKOWY = 1`
 
-`TLOK_CZAS_CYKLU=40`
+`TLOK_CZAS_CYKLU = 40`
 
 Parametry dla kotła z podajnikiem tłokowym. Czas pełnego ruchu tłoka w sekundach. 
 
@@ -164,7 +164,7 @@ Czas w sekundach potrzebny do opróżnienia pełnego zasobnika.
 
 Aktualny czas pozostały do opróżnienia zasobnika w sekundach. UWAGA! po uruchomieniu zliczamy od tej wartości (domyślnie 50% zasobnika) i tracimy poziom zasobnika!! Poziom zasobnika ustawiać najlepiej przez WWW. Poziom jest zapisywany na bieżąco w EEPROM i nie znika po odłączeniu zasilania. 
 
-`PODAJNIK_ALARM_MIN=15`
+`PODAJNIK_ALARM_MIN = 15`
 
 Procent poniżej którego ma wystąpić alarm pustego zasobnika. 
 
@@ -188,19 +188,19 @@ Po spadku temperatury poniżej 45 generowany jest alarm.
 
 `PIEC_TRYB = RECZNY`
 
-`OUT_PODAJNIK=1`
+`OUT_PODAJNIK = 1`
 
-`OUT_POMPACO=0`
+`OUT_POMPACO = 0`
 
-`OUT_POMPACWU=0`
+`OUT_POMPACWU = 0`
 
-`OUT_POMPACWU2=0`
+`OUT_POMPACWU2 = 0`
 
-`OUT_POMPACYRK=0`
+`OUT_POMPACYRK = 0`
 
 moc wentylatora 50%:
 
-`OUT_WENTYLATOR=50`
+`OUT_WENTYLATOR = 50`
 
 Tryb pracy pieca RECZNY, AUTO. jeśli piec ma automatycznie startować po uruchomieniu - ustawiamy AUTO. W trybie ręcznym można włączać (1) lub wyłączać urządzenia (0). Dmuchawę można ustawiać na dowolną moc. 
 
@@ -270,7 +270,7 @@ Wartości 0-100. Moc z jaką będzie chodzić dmuchawa w dopalaniu.
 
 `DM_TLO_MOC =`
 
-Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
+Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic = 290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
 
 ### Algorytm RRM2
 
@@ -278,31 +278,31 @@ Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia popraw�
 
 Tryb wielomocowy. 
 
-`RRM_TLO_WLACZONE=0`
+`RRM_TLO_WLACZONE = 0`
 
 Włączenie tła dla trybu wielomocowego. 
 
-`RRM_TLO_MOC=20`
+`RRM_TLO_MOC = 20`
 
 Moc dmuchawy dla włączonego tła. 
 
-`RRM_TLO_CZAS_PODANIE=10`
+`RRM_TLO_CZAS_PODANIE = 10`
 
 Czas podawania węgla dla włączonego tła. 
 
-`RRM_TLO_CZAS=15`
+`RRM_TLO_CZAS = 15`
 
 Czas trwania tła, w minutach. 
 
-`RRM_MAX_PRZEBICIE_TLO=5`
+`RRM_MAX_PRZEBICIE_TLO = 5`
 
 Jeśli tło podbije TPIEC 5 °C ponad zadaną kończy tło i przechodzi w podtrzymanie. 
 
-`RRM_DOPALANIE_MOC=30`
+`RRM_DOPALANIE_MOC = 30`
 
 Po zakończeniu pracy wchodzi w dopalanie, moc dmuchawy 30%. 
 
-`RRM_DOPALANIE_CZAS=150`
+`RRM_DOPALANIE_CZAS = 150`
 
 Czas dopalania 150 sek. 
 
@@ -316,35 +316,35 @@ Opcja nawęglania - po 5 cyklach podtrzymania powoduje podanie paliwa przez 60s.
 
 Opcja opóźnienia podania paliwa po przejściu w grzanie podajemy 30 sek. później. 
 
-`RRM_WIELE_MOCY=1`
+`RRM_WIELE_MOCY = 1`
 
 Właściwy tryb wielomocowy. Jest możliwość ustawienia do 10 różnych mocy. Piec w zależności od zapotrzebowania na energię wybiera sobie najbardziej odpowiednią moc. W każdej z mocy można dowolnie modyfikować czasy podania i postoju, moc dmuchawy i histerezę. 
 
-`RRW_PODANIE0=10`
+`RRW_PODANIE0 = 10`
 
-`RRW_POSTOJ0=100`
+`RRW_POSTOJ0 = 100`
 
-`RRW_NADMUCH0=30`
+`RRW_NADMUCH0 = 30`
 
 Moc 0, domyślna. 
 
-'RRW_PODANIE1=10'
+`RRW_PODANIE1 = 10`
 
-'RRW_POSTOJ1= 50'
+`RRW_POSTOJ1 = 50`
 
-'RRW_NADMUCH1=40'
+`RRW_NADMUCH1 = 40`
 
-'RRW_HISTEREZA1=20'
+`RRW_HISTEREZA1 = 20`
 
 Przykładowa Moc 1. 
 
-`RRW_PODANIE2=10`
+`RRW_PODANIE2 = 10`
 
-`RRW_POSTOJ2= 50`
+`RRW_POSTOJ2 = 50`
 
-`RRW_NADMUCH2=40`
+`RRW_NADMUCH2 = 40`
 
-`RRW_HISTEREZA2=20`
+`RRW_HISTEREZA2 = 20`
 
 Przykładowa Moc 2, itd.. Można ustawić do 10 mocy. (0-9). 
   
@@ -354,7 +354,7 @@ Przykładowa Moc 2, itd.. Można ustawić do 10 mocy. (0-9).
 
 tryb dla kotłów zasypowych
 
-`ZASYPOWY_MOC=30`
+`ZASYPOWY_MOC = 30`
 
 Wartości 0-100. Parametr mocy dla kotłów zasypowych, bez podajnika. 
 
@@ -383,9 +383,9 @@ Tryb pracy pompy co (ECOAL, BRULI, ZIMA, LATO)
 
 algorytm pracy pompy CO (CIAGLY, CYKLICZNY)
 
-`CO_CZAS_WLACZ=30`
+`CO_CZAS_WLACZ = 30`
 
-`CO_CZAS_WYLACZ=30`
+`CO_CZAS_WYLACZ = 30`
 
 Parametry dla trybu cyklicznego. 
 
@@ -443,9 +443,9 @@ Minimalna temperatura CWU przy której będzie działać cyrkulacja.
 
 Parametry dla trybu cyklicznego w minutach.
 
-`PROG_CYRK_PO=6:0-8:0`
+`PROG_CYRK_PO = 6:0-8:0`
 
-`PROG_CYRK_PO=10:00-12:00`
+`PROG_CYRK_PO = 10:00-12:00`
 
 `PROG_CYRK_*=18:00-`
 
@@ -453,27 +453,27 @@ Parametry dla trybu cyklicznego w minutach.
 
 Parametry sterowania zaworem 4-drogowym
 
-`KRZYWA_GRZANIA-30=55`
+`KRZYWA_GRZANIA-30 = 55`
 
-`KRZYWA_GRZANIA-20=55`
+`KRZYWA_GRZANIA-20 = 55`
 
-`KRZYWA_GRZANIA-10=48`
+`KRZYWA_GRZANIA-10 = 48`
 
-`KRZYWA_GRZANIA-0 =45`
+`KRZYWA_GRZANIA-0 = 45`
 
-`KRZYWA_GRZANIA+5 =45`
+`KRZYWA_GRZANIA+5 = 45`
 
-`KRZYWA_GRZANIA+15=30`
+`KRZYWA_GRZANIA+15 = 30`
 
 Krzywa grzania dla zaworu 4D (uwaga: temperatura za zaworem 4D min.30 °C max 60 °C)
 
-`ZAWOR4D-TRYB=WYLACZONY`
+`ZAWOR4D-TRYB = WYLACZONY`
 
 Tryb pracy: WYLACZONY, ZADANA, KRZYWA (nastawa z krzywej grzania). 
 
-`ZAWOR4D-ZADANA=0`
+`ZAWOR4D-ZADANA = 0`
 
-Jeśli `ZAWOR4D-TRYB=ZADANA` - to tutaj ustawiamy wartość.
+Jeśli `ZAWOR4D-TRYB = ZADANA` - to tutaj ustawiamy wartość.
 
 `ZAWOR4D-CZAS_OTWARCIA = 120`
 
@@ -483,26 +483,26 @@ Jeśli `ZAWOR4D-TRYB=ZADANA` - to tutaj ustawiamy wartość.
 
 Parametry zaworu 4-drogowego:  120s pełne otwarcie, krok 2 sek. pomiar co 50 sek. Parametry ustawić zgodnie z zaleceniami producenta zaworu/siłownika. 
 
-`ZAWOR4D-CZUJNIK=T1`
+`ZAWOR4D-CZUJNIK = T1`
 
 Który czujnik położony jest za zaworem 4-D i należy użyć go do pomiaru
 
-`ZAWOR4D-HISTEREZA=0`
+`ZAWOR4D-HISTEREZA = 0`
 
 Histereza na + i na - od zadanej przy której ma działać korekcja zaworu (w 0,1 °C)
 
-`ZAWOR4D-OBNIZONA=3`
+`ZAWOR4D-OBNIZONA = 3`
 
 O ile °C ma być obniżona temperatura za zaworem 4-D jeśli A6 zwarte do GND
 
-`ZAWOR4D-PRESET=0`
+`ZAWOR4D-PRESET = 0`
 
 Pozycja startowa dla zaworu w % po uruchomieniu
 
-`WWW_AUTH=0`
+`WWW_AUTH = 0`
 
 Autoryzacja www. 0 - brak, 1 - autoryzacja strony, 2 - autoryzacja api, 3 - autoryzacja api i strony
 
-`WWW_HASLO=dXNlcjphZG1pbg==`
+`WWW_HASLO = dXNlcjphZG1pbg==`
 
 Login i hasło zakodowane w base64 np.: user:admin
