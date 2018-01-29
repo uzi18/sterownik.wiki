@@ -45,8 +45,14 @@ Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich 
 
 Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` 
 
+### Detektor Zera
 
-### Detektor 0
+`DETEKTOR_TESTUJE_BEZPIECZNIK=1`
+
+Jeśli zostanie przepalony bezpiecznik zabezpieczający peryferia – pompki, sterownik zaw. 4D, podajnik (na schemacie 1A, na szynie zasilającej moduł _RELAY, opcja 2 – wentylator AC z AVT1679), to włączy się alarm. Można ustawić na 0 jeśli nie ma tego bezpiecznika lub detektor zera został włączony przed nim. 
+
+
+
 ### RTC
 ### Autolato
 ### Czujniki
