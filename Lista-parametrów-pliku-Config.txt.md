@@ -317,10 +317,38 @@ Opcja opóźnienia podania paliwa po przejściu w grzanie podajemy 30 sek. póź
 
 Tryb wielomocowy. 
 
-`RRM_WIELE_MOCY=0`
+`RRM_WIELE_MOCY=1`
 
-1 - tryb wielomocowy. Opcja działa, jeśli w pozycji 37 ustawiono algorytm RRM2. 
+Tryb wielomocowy. Jest możliwość ustawienia do 10 różnych mocy. Piec w zależności od zapotrzebowania na energię wybiera sobie najbardziej odpowiednią moc. W każdej z mocy można dowolnie modyfikować czasy podania i postoju, moc dmuchawy i histerezę. 
 
+`RRW_PODANIE0=10`
+
+`RRW_POSTOJ0=100`
+
+`RRW_NADMUCH0=30`
+
+Moc 0, domyślna. 
+
+'RRW_PODANIE1=10'
+
+'RRW_POSTOJ1= 50'
+
+'RRW_NADMUCH1=40'
+
+'RRW_HISTEREZA1=20'
+
+Przykładowa Moc 1. 
+
+`RRW_PODANIE2=10`
+
+`RRW_POSTOJ2= 50`
+
+`RRW_NADMUCH2=40`
+
+`RRW_HISTEREZA2=20`
+
+Przykładowa Moc 2, itd.. Można ustawić do 10 mocy. (0-9). 
+  
 ### Algorytm zasypowy
 
 `PIEC_ALGORYTM = ZASYPOWY`
@@ -333,6 +361,91 @@ Wartości 0-100. Parametr mocy dla kotłów zasypowych, bez podajnika.
 
 
 ### Termostat, regulator 
+
+`TERMOSTAT1_ZADANA = 20`
+
+`TERMOSTAT1_HISTEREZA = 10`
+
+`TERMOSTAT1_CZUJNIK = TWEW`
+
+`TERMOSTAT1_WYJSCIE = CO`
+
+Przykład termostatu dla czujnika TWEW. W przykładzie temperatura zadana 20.0 °C,  histereza 1.0 °C, steruje pompą CO. 
+
 ### CO
+
+Parametry dla pompy centralnego ogrzewania:
+
+`CO_TRYB = ZIMA`
+
+Tryb pracy pompy co (ECOAL, BRULI, ZIMA, LATO)
+
+`CO_ALGORYTM = CIAGLY`
+
+algorytm pracy pompy CO (CIAGLY, CYKLICZNY)
+
+`CO_CZAS_WLACZ=30`
+
+`CO_CZAS_WYLACZ=30`
+
+Parametry dla trybu cyklicznego. 
+
 ### CWU
+
+Parametry dla pomp Ciepłej Wody Użytkowej: 
+
+`CWU_TRYB = WYLACZ`
+
+Tryb pracy pompy cwu (ECOAL, BRULI, WLACZ, WYLACZ)
+
+`CWU_ALGORYTM = CIAGLY`
+
+Algorytm pracy pompy cwu (CIAGLY, CYKLICZNY). Uwaga - algorytm cykliczny jeszcze nie działa. 
+
+`CWU_PRIORYTET = WYLACZ`
+
+Użyj priorytetu CWU względem CO - WLACZ,WYLACZ
+
+`CWU_ZADANA = 40`
+
+Temperatura zadana dla CWU
+
+`CWU_HISTEREZA = 0`
+
+Histereza grzania CWU
+
+`CWU_T_MAX = 0`
+
+Zabezpieczenie przed zbyt wysoką temperaturą CWU2. Gdy CWU2 przekroczy ten parametr włącza się MIESZANIE. Gdy temperatura spadnie poniżej (CWU_T_MAX + CWU2_HISTEREZA) to wyłącza się mieszanie. 
+
+`CWU2_TRYB = WYLACZ`
+
+`CWU2_ALGORYTM = CIAGLY`
+
+`CWU2_ZADANA = 0`
+
+`CWU2_HISTEREZA = 0`
+
+`CWU2_CZUJNIK = TCWU`
+
+Można zdefiniować parametry pracy dla drugiej pompki CWU. Parametry analogiczne jak wyżej. Dodatkowo można ustawić tryb CWU2_TRYB  = MIESZANIE (opcja dla paneli solarnych). 
+
+`CYRKULACJA_ALGORYTM = WYLACZONY`
+
+Praca pompki cyrkulacyjnej cwu: algorytm CIAGLY, CYKLICZNY, WYLACZONY.
+
+`CYRKULACJA_TMIN = 40`
+
+Minimalna temperatura CWU przy której będzie działać cyrkulacja.
+
+`CYRKULACJA_CZAS_WLACZ = 1`
+
+`CYRKULACJA_CZAS_WYLACZ = 10`
+
+Parametry dla trybu cyklicznego w minutach.
+
+`PROG_CYRK_PO=6:0-8:0`
+`PROG_CYRK_PO=10:00-12:00`
+`PROG_CYRK_*=18:00-`
+
 ### Zawór Czterodrogowy
