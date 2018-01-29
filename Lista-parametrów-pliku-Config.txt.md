@@ -1,5 +1,5 @@
-* [Parametry sieci](https://github.com/uzi18/sterownik/wiki/_new#parametry-sieci)
-* [Parametry dmuchawy](https://github.com/uzi18/sterownik/wiki/_new#parametry-dmuchawy)
+* [Parametry sieci](https://github.com/uzi18/sterownik/wiki/#parametry-sieci)
+* [Parametry dmuchawy](https://github.com/uzi18/sterownik/wiki/#parametry-dmuchawy)
 * Detektor 0
 * RTC
 * Autolato
