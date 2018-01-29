@@ -8,8 +8,8 @@
 * [Parametry pracy pieca](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#parametry-pracy-pieca) 
 * [Algorytm Ecoal](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-ecoal)
 * [Algorytm RR](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rr)
+* [Algorytm RR2](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rr2)
 * [Algorytm RRM](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
-* [Algorytm RRM2](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm2)
 * [Algorytm zasypowy](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-zasypowy)
 * [Termostat, regulator](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#termostat-regulator)
 * [CO](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#co)
@@ -44,7 +44,7 @@ Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich 
 
 `DM_MODULACJA = 1`
 
-Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` ([Algorytm RRM](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
+Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` ([Algorytm RR2](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
 
 `DM_TYP = 0`
 
@@ -246,9 +246,9 @@ Czas postoju pomiędzy kolejnymi podaniami węgla w czasie pracy.
 
 `RR_PRACA_MOC = 40`
 
-### Algorytm RRM
+### Algorytm RR2
 
-`PIEC_ALGORYTM = RRM`
+`PIEC_ALGORYTM = RR2`
 
 W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany parametrami z algorytmu RR (`RR_PODTRZYMANIE_CZAS = `, `RR_PODTRZYMANIE_PODANIE = `, `RR_PODTRZYMANIE_POSTOJ = `, `RR_PODTRZYMANIE_MOC = `, `RR_PODTRZYMANIE_CZAS_LATO = , `RR_PRACA_PODANIE = `, `RR_PRACA_POSTOJ = `, `RR_PRACA_MOC = `) oraz następującymi parametrami: 
 
@@ -272,9 +272,9 @@ Wartości 0-100. Moc z jaką będzie chodzić dmuchawa w dopalaniu.
 
 Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic = 290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
 
-### Algorytm RRM2
+### Algorytm RRM
 
-`PIEC_ALGORYTM = RRM2`
+`PIEC_ALGORYTM = RRM`
 
 Tryb wielomocowy. 
 
