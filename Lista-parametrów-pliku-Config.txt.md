@@ -212,6 +212,8 @@ Algorytm sterowania piecem taki jak w fabrycznym sterowniku Ecoal.
 
 ### Algorytm RR
 
+`PIEC_ALGORYTM = RR`
+
 Tryb podstawowy. Piec nagrzewa się do zadanej temperatury wykorzystując parametry `RR_PRACA`. Gdy osiągnie zadaną temperaturę, przechodzi w podtrzymanie, zgodnie z parametrami `RR_PODTRZYMAIE`. Działają poniższe parametry: 
 
 `RR_PODTRZYMANIE_CZAS = 10`
@@ -232,7 +234,7 @@ Moc dmuchawy w podtrzymaniu.
 
 `RR_PODTRZYMANIE_CZAS_LATO = 0`
 
-Gdy piec jest w trybie lato `CO_TRYB = LATO` (sekcja [CO](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#zegar-rtc)) i parametr ma wartość inną niż 0 to podtrzymanie nie będzie trwać 10min  (tak jak określono w `RR_PODTRZYMANIE_CZAS = 10`) a tyle ile tu sie wpisze. Parametr podawany w minutach. 
+Gdy piec jest w trybie lato `CO_TRYB = LATO` (sekcja [CO](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#co)) i parametr ma wartość inną niż 0 to podtrzymanie nie będzie trwać 10min  (tak jak określono w `RR_PODTRZYMANIE_CZAS = 10`) a tyle ile tu sie wpisze. Parametr podawany w minutach. 
 
 `RR_PRACA_PODANIE = 10`
 
@@ -242,11 +244,13 @@ Czas podawania węgla gdy piec pracuje, w sekundach.
 
 Czas postoju pomiędzy kolejnymi podaniami węgla w czasie pracy. 
 
-`RR_PRACA_MOC = 40
+`RR_PRACA_MOC = 40`
 
 ### Algorytm RRM
 
-W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. 
+`PIEC_ALGORYTM = RRM`
+
+W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany następującymi parametrami: 
 
 `DM_PLUS_CZAS =`
 
@@ -264,12 +268,64 @@ Czas dopalania, w sekundach. Po zakończeniu cyklu palenia dmuchawa podaje jeszc
 
 Wartości 0-100. Moc z jaką będzie chodzić dmuchawa w dopalaniu. 
 
+
+`RRM_TLO_WLACZONE=0`
+
+Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
+
 `DM_TLO_MOC =`
 
-Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
+Możliwość ustawienia mocy nadmuchu dla tła.
+
+`RRM_TLO_MOC=20`
+
+Moc dmuchawy dla włączonego tła. 
+
+`RRM_TLO_CZAS_PODANIE=10`
+
+Czas podawania węgla dla włączonego tła. 
+
+`RRM_TLO_CZAS=15`
+
+Czas trwania tła, w minutach. 
+
+`RRM_MAX_PRZEBICIE_TLO=5`
+
+Jeśli tło podbije TPIEC 5 °C ponad zadaną kończy tło i przechodzi w podtrzymanie. 
+
+`RRM_DOPALANIE_MOC=30`
+
+Po zakończeniu pracy wchodzi w dopalanie, moc dmuchawy 30%. 
+
+`RRM_DOPALANIE_CZAS=150`
+
+Czas dopalania 150 sek. 
+
+`RRM_NAWEGLANIE_CYKL = 5`
+
+`RRM_NAWEGLANIE = 60`
+
+Opcja nawęglania - po 5 cyklach podtrzymania powoduje podanie paliwa przez 60s. (max 240s). Opcja przydatna, jeśli zdarza się, że w podtrzymaniu wypala się krater w retorcie lub temperatura podajnika wzrasta. Węgiel jest podawany bez włączania dmuchawy. 
+
+`RRM_OPOZNIENIE_PODANIA = 30`
+
+Opcja opóźnienia podania paliwa po przejściu w grzanie podajemy 30 sek. później. 
 
 ### Algorytm RRM2
+
+`PIEC_ALGORYTM = RRM2`
+
+Tryb wielomocowy. 
+
+`RRM_WIELE_MOCY=0`
+
+1 - tryb wielomocowy. Opcja działa, jeśli w pozycji 37 ustawiono algorytm RRM2. 
+
 ### Algorytm zasypowy
+
+`PIEC_ALGORYTM = ZASYPOWY`
+
+tryb dla kotłów zasypowych
 
 `ZASYPOWY_MOC=30`
 
