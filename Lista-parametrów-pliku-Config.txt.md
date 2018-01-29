@@ -276,7 +276,7 @@ Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia popraw�
 
 `PIEC_ALGORYTM = RRM`
 
-Tryb wielomocowy. 
+Jest to poprawiony i rozbudowany tryb RR2. Sterowany jest parametrami z prefiksem `RRM_` oraz `RRW_` jeśli jest włączona opcja `RM_WIELE_MOCY = 1`. Jeżeli parametry `RRM_` i `RRW_` tego nie określają, algorytm może korzystać także z parametrów z wcześniejszych algorytmów, tj. z prefiksem `RR_` i `DM_`. 
 
 `RRM_TLO_WLACZONE = 0`
 
