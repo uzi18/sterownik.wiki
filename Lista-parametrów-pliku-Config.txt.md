@@ -250,7 +250,7 @@ Czas postoju pomiędzy kolejnymi podaniami węgla w czasie pracy.
 
 `PIEC_ALGORYTM = RRM`
 
-W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany następującymi parametrami: 
+W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany parametrami z algorytmu RR (`RR_PODTRZYMANIE_CZAS = `, `RR_PODTRZYMANIE_PODANIE = `, `RR_PODTRZYMANIE_POSTOJ = `, `RR_PODTRZYMANIE_MOC = `, `RR_PODTRZYMANIE_CZAS_LATO = , `RR_PRACA_PODANIE = `, `RR_PRACA_POSTOJ = `, `RR_PRACA_MOC = `) oraz następującymi parametrami: 
 
 `DM_PLUS_CZAS =`
 
@@ -268,14 +268,19 @@ Czas dopalania, w sekundach. Po zakończeniu cyklu palenia dmuchawa podaje jeszc
 
 Wartości 0-100. Moc z jaką będzie chodzić dmuchawa w dopalaniu. 
 
+`DM_TLO_MOC =`
+
+Możliwość ustawienia mocy nadmuchu dla tła. Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
+
+### Algorytm RRM2
+
+`PIEC_ALGORYTM = RRM2`
+
+Tryb wielomocowy. 
 
 `RRM_TLO_WLACZONE=0`
 
-Parametr tło umożliwia poprawę parametrów spalania. Po zakończeniu pracy pieca przez pewien czas jest podawana większa ilość paliwa i powietrza niż wynikałoby to z podtrzymania. Cytat wyjaśniający działanie, za http://forum.bolecki.pl/index.php?topic=290.0: Jeśli nie ma problemu z "normalnym" paleniem. tj piec pracuje spokojnie w szerokim zakresie mocy, palnik się nie zapada i nie przesypuje to można się pobawić tłem. Ogólnie powinno poprawić jakość spalania, ilość sadzy na wymienniku powinna się zmniejszyć- na jej miejsce powinien pojawić się szary pył łatwiejszy do czyszczenia. Spalanie powinno pozostać na podobnym lub nieznacznie wyższym poziomie. W kwestii palenia w lecie to większość głosów jest za tym aby tło wyłączyć.   
-
-`DM_TLO_MOC =`
-
-Możliwość ustawienia mocy nadmuchu dla tła.
+Włączenie tła dla trybu wielomocowego. 
 
 `RRM_TLO_MOC=20`
 
@@ -311,15 +316,9 @@ Opcja nawęglania - po 5 cyklach podtrzymania powoduje podanie paliwa przez 60s.
 
 Opcja opóźnienia podania paliwa po przejściu w grzanie podajemy 30 sek. później. 
 
-### Algorytm RRM2
-
-`PIEC_ALGORYTM = RRM2`
-
-Tryb wielomocowy. 
-
 `RRM_WIELE_MOCY=1`
 
-Tryb wielomocowy. Jest możliwość ustawienia do 10 różnych mocy. Piec w zależności od zapotrzebowania na energię wybiera sobie najbardziej odpowiednią moc. W każdej z mocy można dowolnie modyfikować czasy podania i postoju, moc dmuchawy i histerezę. 
+Właściwy tryb wielomocowy. Jest możliwość ustawienia do 10 różnych mocy. Piec w zależności od zapotrzebowania na energię wybiera sobie najbardziej odpowiednią moc. W każdej z mocy można dowolnie modyfikować czasy podania i postoju, moc dmuchawy i histerezę. 
 
 `RRW_PODANIE0=10`
 
@@ -445,7 +444,65 @@ Minimalna temperatura CWU przy której będzie działać cyrkulacja.
 Parametry dla trybu cyklicznego w minutach.
 
 `PROG_CYRK_PO=6:0-8:0`
+
 `PROG_CYRK_PO=10:00-12:00`
+
 `PROG_CYRK_*=18:00-`
 
 ### Zawór Czterodrogowy
+
+Parametry sterowania zaworem 4-drogowym
+
+`KRZYWA_GRZANIA-30=55`
+
+`KRZYWA_GRZANIA-20=55`
+
+`KRZYWA_GRZANIA-10=48`
+
+`KRZYWA_GRZANIA-0 =45`
+
+`KRZYWA_GRZANIA+5 =45`
+
+`KRZYWA_GRZANIA+15=30`
+
+Krzywa grzania dla zaworu 4D (uwaga: temperatura za zaworem 4D min.30 °C max 60 °C)
+
+`ZAWOR4D-TRYB=WYLACZONY`
+
+Tryb pracy: WYLACZONY, ZADANA, KRZYWA (nastawa z krzywej grzania). 
+
+`ZAWOR4D-ZADANA=0`
+
+Jeśli `ZAWOR4D-TRYB=ZADANA` - to tutaj ustawiamy wartość.
+
+`ZAWOR4D-CZAS_OTWARCIA = 120`
+
+`ZAWOR4D-CZAS_KROK = 2`
+
+`ZAWOR4D-CZAS_POMIARU = 50`
+
+Parametry zaworu 4-drogowego:  120s pełne otwarcie, krok 2 sek. pomiar co 50 sek. Parametry ustawić zgodnie z zaleceniami producenta zaworu/siłownika. 
+
+`ZAWOR4D-CZUJNIK=T1`
+
+Który czujnik położony jest za zaworem 4-D i należy użyć go do pomiaru
+
+`ZAWOR4D-HISTEREZA=0`
+
+Histereza na + i na - od zadanej przy której ma działać korekcja zaworu (w 0,1 °C)
+
+`ZAWOR4D-OBNIZONA=3`
+
+O ile °C ma być obniżona temperatura za zaworem 4-D jeśli A6 zwarte do GND
+
+`ZAWOR4D-PRESET=0`
+
+Pozycja startowa dla zaworu w % po uruchomieniu
+
+`WWW_AUTH=0`
+
+Autoryzacja www. 0 - brak, 1 - autoryzacja strony, 2 - autoryzacja api, 3 - autoryzacja api i strony
+
+`WWW_HASLO=dXNlcjphZG1pbg==`
+
+Login i hasło zakodowane w base64 np.: user:admin
