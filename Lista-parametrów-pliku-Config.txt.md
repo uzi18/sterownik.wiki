@@ -43,7 +43,7 @@ Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich 
 
 `DM_MODULACJA = 1`
 
-Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` 
+Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry: `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` ([Algorytm RRM](https://github.com/uzi18/sterownik/wiki/Lista-parametr%C3%B3w-pliku-Config.txt#algorytm-rrm)
 
 `DM_TYP=0`
 
