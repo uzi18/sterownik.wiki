@@ -35,6 +35,13 @@ Offset dmuchawy. Może przybierać wartości dodatnie lub ujemne. Ustawić odpow
 
 `DM_OFFSET = 0`
 
+Przyjmuje wartości 0 lub 1. Jeśli dmuchawa działa odwrotnie, tzn. na niskich biegach szybko, na wysokich wolno, to trzeba ustawić na 1. 
+
+`DM_INWERSJA_PWM = 0`
+
+Przyjmuje wartości 0 lub 1. Dla 0 nie ma modulacji prądu dla rozruchu silnika dmuchawy, dopalania, tła i podniesienia mocy. Jeśli ustawiono na 1, można zmieniać parametry 15-19 `DM_PLUS_CZAS =` `DM_PLUS_MOC =` `DM_DOPALANIE_CZAS =` `DM_DOPALANIE_MOC =` `DM_TLO_MOC =` 
+
+
 ### Detektor 0
 ### RTC
 ### Autolato
