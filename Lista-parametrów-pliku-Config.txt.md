@@ -130,6 +130,10 @@ Mapowanie czujnika temperatury spalin. Może przyjmować wartości `MAX31855[0]`
 
 Do czujnika T4 można przypisać czujnik ultradźwiękowy poziomu węgla w zasobniku JSN-SR04T v. 2.0. Podłączamy TX czujnika pod RX2 na płytce Mega w pole R27 modułu wstawiamy rezystor 47k. 
 
+`TPIEC=KTY81[1]`
+
+Mapuje czujnik KTY81-210 na wejście A1 Arduino. Można podłączyć czujniki analogowe KTY81-210, każdy do oddzielnego wejścia. 
+
 `OFFSET_T1 = -100`
 
 Do każdego czujnika można dodać offset. Tutaj przykładowo dla czujnika T1 obniżenie odczytywanej temperatury o 10 °C. 
