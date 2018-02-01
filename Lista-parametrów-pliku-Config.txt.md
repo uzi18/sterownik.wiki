@@ -190,6 +190,14 @@ Temperatura załączenia pomp.
 
 Po spadku temperatury poniżej 45 generowany jest alarm. 
 
+`PIEC_ZADANA = 50`
+
+Tempertura zadana pieca
+
+`PIEC_HISTEREZA = 0`
+
+Histereza temperatury zadanej, 1 = 0.1 °C
+
 `PIEC_TRYB = RECZNY`
 
 `OUT_PODAJNIK = 1`
