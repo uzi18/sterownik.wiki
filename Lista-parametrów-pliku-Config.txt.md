@@ -292,7 +292,7 @@ Jest to poprawiony i rozbudowany tryb RR2. Sterowany jest parametrami z prefikse
 
 `RRM_TLO_WLACZONE = 0`
 
-Włączenie tła dla trybu wielomocowego. 
+Włączenie tła i dopalania dla trybu wielomocowego. 1- tło włączone, 2-włączone dopalanie
 
 `RRM_TLO_MOC = 20`
 
