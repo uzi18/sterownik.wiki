@@ -110,6 +110,8 @@ Wartości 0 lub 1. Jeśli 1 – pobiera dane z czujników temperatury sterownik�
 
 `TZEW = DALLAS[1234567891234567]`
 
+`TWEW = DALLAS[1234567891234567]`
+
 `TPIEC = DALLAS[1234567891234567]`
 
 `TPOWROT = DALLAS[1234567891234567]`
