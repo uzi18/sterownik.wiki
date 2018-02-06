@@ -264,7 +264,7 @@ Czas postoju pomiędzy kolejnymi podaniami węgla w czasie pracy.
 
 `PIEC_ALGORYTM = RR2`
 
-W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany parametrami z algorytmu RR (`RR_PODTRZYMANIE_CZAS = `, `RR_PODTRZYMANIE_PODANIE = `, `RR_PODTRZYMANIE_POSTOJ = `, `RR_PODTRZYMANIE_MOC = `, `RR_PODTRZYMANIE_CZAS_LATO = , `RR_PRACA_PODANIE = `, `RR_PRACA_POSTOJ = `, `RR_PRACA_MOC = `) oraz następującymi parametrami: 
+W tym algorytmie działają polepszacze spalania - tło, dopalanie, plus. Sterowany parametrami z algorytmu RR (`RR_PODTRZYMANIE_CZAS = `, `RR_PODTRZYMANIE_PODANIE = `, `RR_PODTRZYMANIE_POSTOJ = `, `RR_PODTRZYMANIE_MOC = `, `RR_PODTRZYMANIE_CZAS_LATO = `, `RR_PRACA_PODANIE = `, `RR_PRACA_POSTOJ = `, `RR_PRACA_MOC = `) oraz następującymi parametrami: 
 
 `DM_PLUS_CZAS =`
 
@@ -329,6 +329,10 @@ Opcja nawęglania - po 5 cyklach podtrzymania powoduje podanie paliwa przez 60s.
 `RRM_OPOZNIENIE_PODANIA = 30`
 
 Opcja opóźnienia podania paliwa po przejściu w grzanie podajemy 30 sek. później. 
+
+`RRM_T_WYL_TLO = 2`
+
+Jeśli temperatura zewnętrzna wzrośnie powyżej podanego progu, to zostanie wyłączone tło (w tym przykładzie tło wyłącza się, jeśli na dworze jest cieplej niż 2 °C). 
 
 `RRM_WIELE_MOCY = 1`
 
