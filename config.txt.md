@@ -100,13 +100,14 @@ Może przyjmować wartości 0 lub WYL_ALGO. Jeśli ustawiono WYL_ALGO, to po wej
 
 ### Czujniki
 Pobieranie wszystkich czujnikow ze sterownika Ecoal lub Bruli poprzez RS232.
-`T_MAPUJ_Z_ECOAL = 1`
-lub
-`T_MAPUJ_Z_BRULI = 1`
-lub tylko pojedynczego:
+
+`T_MAPUJ_Z_ECOAL = 1`  
+lub  
+`T_MAPUJ_Z_BRULI = 1`  
+lub tylko pojedynczego:  
 `TPIEC=ECOAL[CO]`
 
-Czujniki Dallas:
+Przykład mapowania czujników Dallas:
 
 `TPIEC = DALLAS[1234567891234567]`
 
@@ -124,7 +125,7 @@ Czujniki Dallas:
 
 `T1 = DALLAS[1234567891234567]`
 
-Przykład mapowania czujników dallas. Identyfikatory czujników dostępne pod adresem http://adres_ip_lucjana/dallas. 
+Identyfikatory czujników dostępne tez pod adresem http://adres_ip_lucjana/dallas. 
 
 `TSPALINY = MAX31855[0]`
 
