@@ -104,7 +104,7 @@ Pobieranie wszystkich czujnikow ze sterownika Ecoal lub Bruli poprzez RS232.
 `T_MAPUJ_Z_ECOAL = 1`  
 lub  
 `T_MAPUJ_Z_BRULI = 1`  
-lub tylko pojedynczego:  
+lub tylko pojedynczego gdzie parametr to jeden z `CO,POWROT,PODAJNIK,CWU,ZEW,WEW,SPALINY,PODLOGA`:  
 `TPIEC=ECOAL[CO]`
 
 Przykład mapowania czujników Dallas:
