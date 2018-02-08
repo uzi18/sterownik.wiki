@@ -99,17 +99,14 @@ Alternatywnie, można określić temperaturę wewnętrzną, po osiągnięciu kt�
 Może przyjmować wartości 0 lub WYL_ALGO. Jeśli ustawiono WYL_ALGO, to po wejściu w tryb lato piec zostanie wyłączony. 
 
 ### Czujniki
-Pobieranie wszystkich czujnikow z ecoal lub bruli:
-
+Pobieranie wszystkich czujnikow ze sterownika Ecoal lub Bruli poprzez RS232.
 `T_MAPUJ_Z_ECOAL = 1`
 lub
 `T_MAPUJ_Z_BRULI = 1`
-
-lub pojedynczego:
-
+lub tylko pojedynczego:
 `TPIEC=ECOAL[CO]`
 
-Wartości 0 lub 1. Jeśli 1 – pobiera dane z czujników temperatury sterowników Ecoal lub Bruli po RS232.
+Czujniki Dallas:
 
 `TPIEC = DALLAS[1234567891234567]`
 
