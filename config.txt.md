@@ -3,7 +3,7 @@
 * [Detektor zera](https://github.com/uzi18/sterownik/wiki/config.txt#detektor-zera)
 * [Zegar RTC](https://github.com/uzi18/sterownik/wiki/config.txt#zegar-rtc)
 * [Autolato](https://github.com/uzi18/sterownik/wiki/config.txt#autolato)
-* [Czujniki](https://github.com/uzi18/sterownik/wiki/config.txt#czujniki)
+* [Czujniki - konfiguracja,mapowanie](https://github.com/uzi18/sterownik/wiki/config.txt#czujniki)
 * [Parametry podajnika](https://github.com/uzi18/sterownik/wiki/config.txt#parametry-podajnika)
 * [Parametry pracy pieca](https://github.com/uzi18/sterownik/wiki/config.txt#parametry-pracy-pieca) 
 * [Algorytm Ecoal](https://github.com/uzi18/sterownik/wiki/config.txt#algorytm-ecoal)
