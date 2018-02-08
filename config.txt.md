@@ -105,7 +105,7 @@ Pobieranie wszystkich czujnikow ze sterownika Ecoal lub Bruli poprzez RS232.
 lub  
 `T_MAPUJ_Z_BRULI = 1`  
 
-to ekwiwalent:
+to ekwiwalent:   
 `TCWU =ECOAL[CWU]`   
 `TPIEC =ECOAL[CO]`   
 `TPOWROT =ECOAL[POWROT]`   
