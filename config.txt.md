@@ -19,14 +19,10 @@
 
 ### Parametry sieci
 
-`NET_IP = 192.168.2.4`
-
-`NET_MAC = 1A1B1C1D1E1F`
-
-`NET_BRAMA = 192.168.2.1`
-
-`NET_MASKA = 255.255.255.0`
-
+`NET_IP = 192.168.2.4`   
+`NET_MAC = 1A1B1C1D1E1F`   
+`NET_BRAMA = 192.168.2.1`   
+`NET_MASKA = 255.255.255.0`   
 `NET_DNS = 192.168.2.1`
 
 Parametry sieci: adres IP Lucjana, adres MAC modułu ethernet shield, brama domyślna, maska podsieci i adres serwera DNS:
@@ -71,10 +67,8 @@ Jeśli zostanie przepalony bezpiecznik zabezpieczający peryferia – pompki, st
 
 Przełączenie zegara na czas zimowy. Przyjmuje wartości 0 lub 1, gdzie 1 to czas zimowy. 
 
-`RTC = 2017-04-07 12:13:14`
-
-`RTC_DATA = 2017-04-07`
-
+`RTC = 2017-04-07 12:13:14`   
+`RTC_DATA = 2017-04-07`   
 `RTC_CZAS = 12:13:14`
 
 Jeśli zegar nie może pobrać czasu z Internetu, można ustawić datę i czas lub samą datę i sam czas ręcznie. 
@@ -145,22 +139,18 @@ Do każdego czujnika można dodać offset. Tutaj przykładowo dla czujnika T1 ob
 
 ### Parametry podajnika
 
-`PODAJNIK_CZAS_WYRZUTU = 5`
-
+`PODAJNIK_CZAS_WYRZUTU = 5`   
 `PODAJNIK_T_MAX = 60`
 
 Zabezpieczenie przed cofaniem sie żaru. Jeśli TPODAJNIK wzrośnie powyżej T_MAX, uruchamia sie podajnik na czas wyrzutu paliwa z podajnika 5min. i uruchamia sie alarm. 
 
-`PODAJNIK_CZAS_PODNOSZENIA = 30`
-
-`PODAJNIK_T_WYSOKA_POWTORKI = 0`
-
+`PODAJNIK_CZAS_PODNOSZENIA = 30`   
+`PODAJNIK_T_WYSOKA_POWTORKI = 0`   
 `PODAJNIK_T_WYSOKA = 50`
 
 Jeśli TPODAJNIK wzrośnie powyżej T_WYSOKA, uruchamia sie cykle 30 sek.  (razy ilość powtórek jeśli ustawiono) podnoszenia żaru. 
 
-`PODAJNIK_TLOKOWY = 1`
-
+`PODAJNIK_TLOKOWY = 1`   
 `TLOK_CZAS_CYKLU = 40`
 
 Parametry dla kotła z podajnikiem tłokowym. Czas pełnego ruchu tłoka w sekundach. 
@@ -203,16 +193,11 @@ Tempertura zadana pieca
 
 Histereza temperatury zadanej, 1 = 0.1 °C
 
-`PIEC_TRYB = RECZNY`
-
-`OUT_PODAJNIK = 1`
-
-`OUT_POMPACO = 0`
-
-`OUT_POMPACWU = 0`
-
-`OUT_POMPACWU2 = 0`
-
+`PIEC_TRYB = RECZNY`   
+`OUT_PODAJNIK = 1`   
+`OUT_POMPACO = 0`   
+`OUT_POMPACWU = 0`   
+`OUT_POMPACWU2 = 0`   
 `OUT_POMPACYRK = 0`
 
 moc wentylatora 50%:
@@ -323,8 +308,7 @@ Po zakończeniu pracy wchodzi w dopalanie, moc dmuchawy 30%.
 
 Czas dopalania 150 sek. 
 
-`RRM_NAWEGLANIE_CYKL = 5`
-
+`RRM_NAWEGLANIE_CYKL = 5`   
 `RRM_NAWEGLANIE = 60`
 
 Opcja nawęglania - po 5 cyklach podtrzymania powoduje podanie paliwa przez 60s. (max 240s). Opcja przydatna, jeśli zdarza się, że w podtrzymaniu wypala się krater w retorcie lub temperatura podajnika wzrasta. Węgiel jest podawany bez włączania dmuchawy. 
@@ -341,30 +325,22 @@ Jeśli temperatura zewnętrzna wzrośnie powyżej podanego progu, to zostanie wy
 
 Właściwy tryb wielomocowy. Jest możliwość ustawienia do 10 różnych mocy. Piec w zależności od zapotrzebowania na energię wybiera sobie najbardziej odpowiednią moc. W każdej z mocy można dowolnie modyfikować czasy podania i postoju, moc dmuchawy i histerezę. 
 
-`RRW_PODANIE0 = 10`
-
-`RRW_POSTOJ0 = 100`
-
+`RRW_PODANIE0 = 10`   
+`RRW_POSTOJ0 = 100`   
 `RRW_NADMUCH0 = 30`
 
 Moc 0, domyślna. 
 
-`RRW_PODANIE1 = 10`
-
-`RRW_POSTOJ1 = 50`
-
-`RRW_NADMUCH1 = 40`
-
+`RRW_PODANIE1 = 10`   
+`RRW_POSTOJ1 = 50`   
+`RRW_NADMUCH1 = 40`   
 `RRW_HISTEREZA1 = 20`
 
 Przykładowa Moc 1. 
 
-`RRW_PODANIE2 = 10`
-
-`RRW_POSTOJ2 = 50`
-
-`RRW_NADMUCH2 = 40`
-
+`RRW_PODANIE2 = 10`   
+`RRW_POSTOJ2 = 50`   
+`RRW_NADMUCH2 = 40`   
 `RRW_HISTEREZA2 = 20`
 
 Przykładowa Moc 2, itd.. Można ustawić do 10 mocy. (0-9). 
@@ -382,12 +358,9 @@ Wartości 0-100. Parametr mocy dla kotłów zasypowych, bez podajnika.
 
 ### Termostat, regulator 
 
-`TERMOSTAT1_ZADANA = 20`
-
-`TERMOSTAT1_HISTEREZA = 10`
-
-`TERMOSTAT1_CZUJNIK = TWEW`
-
+`TERMOSTAT1_ZADANA = 20`   
+`TERMOSTAT1_HISTEREZA = 10`   
+`TERMOSTAT1_CZUJNIK = TWEW`   
 `TERMOSTAT1_WYJSCIE = CO`
 
 Przykład termostatu dla czujnika TWEW. W przykładzie temperatura zadana 20.0 °C,  histereza 1.0 °C, steruje pompą CO. 
@@ -404,8 +377,7 @@ Tryb pracy pompy co (ECOAL, BRULI, ZIMA, LATO)
 
 algorytm pracy pompy CO (CIAGLY, CYKLICZNY)
 
-`CO_CZAS_WLACZ = 30`
-
+`CO_CZAS_WLACZ = 30`   
 `CO_CZAS_WYLACZ = 30`
 
 Parametry dla trybu cyklicznego. 
@@ -438,14 +410,10 @@ Histereza grzania CWU
 
 Zabezpieczenie przed zbyt wysoką temperaturą CWU2. Gdy CWU2 przekroczy ten parametr włącza się MIESZANIE. Gdy temperatura spadnie poniżej (CWU_T_MAX + CWU2_HISTEREZA) to wyłącza się mieszanie. 
 
-`CWU2_TRYB = WYLACZ`
-
-`CWU2_ALGORYTM = CIAGLY`
-
-`CWU2_ZADANA = 0`
-
-`CWU2_HISTEREZA = 0`
-
+`CWU2_TRYB = WYLACZ`   
+`CWU2_ALGORYTM = CIAGLY`   
+`CWU2_ZADANA = 0`   
+`CWU2_HISTEREZA = 0`   
 `CWU2_CZUJNIK = TCWU`
 
 Można zdefiniować parametry pracy dla drugiej pompki CWU. Parametry analogiczne jak wyżej. Dodatkowo można ustawić tryb CWU2_TRYB  = MIESZANIE (opcja dla paneli solarnych). 
@@ -458,32 +426,24 @@ Praca pompki cyrkulacyjnej cwu: algorytm CIAGLY, CYKLICZNY, WYLACZONY.
 
 Minimalna temperatura CWU przy której będzie działać cyrkulacja.
 
-`CYRKULACJA_CZAS_WLACZ = 1`
-
+`CYRKULACJA_CZAS_WLACZ = 1`   
 `CYRKULACJA_CZAS_WYLACZ = 10`
 
 Parametry dla trybu cyklicznego w minutach.
 
-`PROG_CYRK_PO = 6:0-8:0`
-
-`PROG_CYRK_PO = 10:00-12:00`
-
+`PROG_CYRK_PO = 6:0-8:0`   
+`PROG_CYRK_PO = 10:00-12:00`   
 `PROG_CYRK_*=18:00-`
 
 ### Zawór Czterodrogowy
 
 Parametry sterowania zaworem 4-drogowym
 
-`KRZYWA_GRZANIA-30 = 55`
-
-`KRZYWA_GRZANIA-20 = 55`
-
-`KRZYWA_GRZANIA-10 = 48`
-
-`KRZYWA_GRZANIA-0 = 45`
-
-`KRZYWA_GRZANIA+5 = 45`
-
+`KRZYWA_GRZANIA-30 = 55`   
+`KRZYWA_GRZANIA-20 = 55`   
+`KRZYWA_GRZANIA-10 = 48`   
+`KRZYWA_GRZANIA-0 = 45`   
+`KRZYWA_GRZANIA+5 = 45`   
 `KRZYWA_GRZANIA+15 = 30`
 
 Krzywa grzania dla zaworu 4D (uwaga: temperatura za zaworem 4D min.30 °C max 60 °C)
@@ -496,10 +456,8 @@ Tryb pracy: WYLACZONY, ZADANA, KRZYWA (nastawa z krzywej grzania).
 
 Jeśli `ZAWOR4D-TRYB = ZADANA` - to tutaj ustawiamy wartość.
 
-`ZAWOR4D-CZAS_OTWARCIA = 120`
-
-`ZAWOR4D-CZAS_KROK = 2`
-
+`ZAWOR4D-CZAS_OTWARCIA = 120`   
+`ZAWOR4D-CZAS_KROK = 2`   
 `ZAWOR4D-CZAS_POMIARU = 50`
 
 Parametry zaworu 4-drogowego:  120s pełne otwarcie, krok 2 sek. pomiar co 50 sek. Parametry ustawić zgodnie z zaleceniami producenta zaworu/siłownika. 
