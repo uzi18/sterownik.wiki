@@ -42,7 +42,7 @@ Podgląd layout, adresu oraz działania mamy klikając<br>
 ![layout_podgląd_chrome](https://user-images.githubusercontent.com/93834521/142280304-a2e69591-e665-407b-a110-8dfd1feb6707.JPG)<br>
 Integracja gotowa. Pozostało dodać integrację do dasboarda jako adres witryny podając odpowiednie powiększenie.<br>
 Dodatkowo zrobiłem analogicznie dla CWU.<br>
-Dashboard dodajemy adres witryny<br>
+Wchodzimy na dashboard ale nie node-red tylko HA i dodajemy Strona Web - jak na zdjęciu<br>
 ![dodawanie_dashboard](https://user-images.githubusercontent.com/93834521/142280288-c0558c36-58de-4a39-8bd3-b2a7c4fc1f1d.JPG)<br>
 W moim przypadku adres który wkleiłem dodając do głównego widoku HA to: http://192.168.1.161:1880/endpoint/ui/#!/0?socketid=K7CdTHZy8CCpON3KAAAn<br>
 skopiowany z przeglądarki jak na widoku powyżej.<br>
