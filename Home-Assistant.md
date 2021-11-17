@@ -46,4 +46,6 @@ Wchodzimy na dashboard ale nie node-red tylko HA i dodajemy Strona Web - jak na 
 ![dodawanie_dashboard](https://user-images.githubusercontent.com/93834521/142280288-c0558c36-58de-4a39-8bd3-b2a7c4fc1f1d.JPG)<br>
 W moim przypadku adres który wkleiłem dodając do głównego widoku HA to: http://192.168.1.161:1880/endpoint/ui/#!/0?socketid=K7CdTHZy8CCpON3KAAAn<br>
 skopiowany z przeglądarki jak na widoku powyżej.<br>
+Efekt końcowy<br>
+![Lucjan_Home Assistant_CO_CWU](https://user-images.githubusercontent.com/93834521/142288495-c258ac64-9542-4171-9922-cbc2948bb0a8.jpg)<br>
 Powodzenia !!!<br>
